@@ -18,3 +18,4 @@ ROS Control的框架大体如下：
 
 * 黄色方框部分就是我们前面所说的控制
 * Hardware Resource Interface Layer和hardware_interface::RobotHW部分就是我们所说的交互
+  * Hardware Resource Interface Layer中含有Joint Command Interface、Joint State Interfaces等
