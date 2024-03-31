@@ -13,6 +13,14 @@
 
 ```mermaid
 graph TB
+
 A(rrbot.xacro) --include--> B(rrbot.gazebo) --> B1[Gazebo相关配置]
 A --include--> C(material.xacro) --> C1[定义的一些材质，如颜色等]
 ```
+
+# Gazebo，启动！
+
+配置完成之后，即可启动gazebo并加载配置后的xacro文件。具体见：https://github.com/zitongbai/learn_gazebo_ros_control/blob/main/rrbot_gazebo/launch/rrbot_world.launch
+
+
+
