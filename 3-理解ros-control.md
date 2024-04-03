@@ -17,5 +17,9 @@ ROS Control的框架大体如下：
 ![image](https://github.com/zitongbai/learn_gazebo_ros_control/assets/128660490/a9a8acef-19f5-483e-8384-bcf349f953b6)
 
 * 黄色方框部分就是我们前面所说的控制
-* Hardware Resource Interface Layer和hardware_interface::RobotHW部分就是我们所说的交互
-  * Hardware Resource Interface Layer中含有Joint Command Interface、Joint State Interfaces等
+* 橙色hardware_interface::RobotHW部分就是我们所说的交互
+* 以上两个部分之间会进行数据传递，为了方便二者之间的数据交互，需要规定相同的接口，对应灰色部分的hardware resource interface layer
+
+# 更多资源
+
+这里有一个写的很好的blog，建议阅读：https://fjp.at/posts/ros/ros-control/
